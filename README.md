@@ -6,6 +6,10 @@ Reúne en una ventana flotante las marcas de banda, los colores de suelo, la cue
 **Autor:** warrinton — Discord: @warrinton
 **Idiomas:** español (esES / esMX) e inglés. No necesita otros addons.
 
+![UltimateLeader en WoW 5.4.8](docs/captura-juego.png)
+
+*Ventana flotante (arriba a la derecha) y configuración en la pestaña Alertas, con un texto traducido al inglés y mensajes guardados.*
+
 ## Instalación
 1. Descarga el zip de la versión que quieras.
 2. Copia la carpeta `UltimateLeader` en `World of Warcraft/Interface/AddOns/`.
