@@ -14,7 +14,7 @@
 local ADDON_NAME, ns = ...
 local L = ns.L
 
-ns.VERSION = "1.0.3.2"
+ns.VERSION = "1.0.3.3"
 ns.MEDIA = "Interface\\AddOns\\" .. ADDON_NAME .. "\\media\\"
 ns.commands = {}
 
@@ -728,13 +728,20 @@ end
 ------------------------------------------------------------------------
 -- Acciones de líder
 ------------------------------------------------------------------------
--- Botón M. Desp.: si ya hay maestro despojador, pasa a botín libre; si no, te lo asigna a ti.
-function ns:ToggleMasterLoot()
+-- Botón M. Desp.: clic derecho pone necesidad antes que codicia; clic izquierdo
+-- alterna: si ya hay maestro despojador lo quita (necesidad antes que codicia), si no, te lo asigna.
+function ns:SetNeedBeforeGreed()
     if not ns.InGroup() then return ns:Print(L["NEED_GROUP"]) end
     if not ns.IsLeader() then return ns:Print(L["NEED_LEAD"]) end
-    if GetLootMethod() == "master" then
-        SetLootMethod("freeforall")
-        ns:Print(L["LOOT_FFA"])
+    SetLootMethod("needbeforegreed")
+    ns:Print(L["LOOT_NBG"])
+end
+
+function ns:ToggleMasterLoot(button)
+    if not ns.InGroup() then return ns:Print(L["NEED_GROUP"]) end
+    if not ns.IsLeader() then return ns:Print(L["NEED_LEAD"]) end
+    if button == "RightButton" or GetLootMethod() == "master" then
+        ns:SetNeedBeforeGreed()
     else
         ns:SetMasterLoot()
     end

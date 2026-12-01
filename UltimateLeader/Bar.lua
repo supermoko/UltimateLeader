@@ -300,7 +300,7 @@ function ns:BuildBar()
 
     -- Líder
     local leader = {
-        ActionItem("ML", MEDIA .. "Loot", "BTN_ML", L["BTN_ML"], L["TIP_ML"], function() ns:ToggleMasterLoot() end),
+        ActionItem("ML", MEDIA .. "Loot", "BTN_ML", L["BTN_ML"], L["TIP_ML"], function(_, button) ns:ToggleMasterLoot(button) end),
         ActionItem("MLPass", MEDIA .. "LootPass", "BTN_MLPASS", L["BTN_MLPASS"], L["TIP_MLPASS"],
             function(self) if passMenu and passMenu:IsShown() then passMenu:Hide() else ShowPassMenu(self) end end),
         ActionItem("Assist", MEDIA .. "AssistAdd", "BTN_ASSIST", L["BTN_ASSIST"], L["TIP_ASSIST"], function() ns:SetAssistAll(true) end),

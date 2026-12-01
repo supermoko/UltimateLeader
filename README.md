@@ -21,7 +21,7 @@ Reúne en una ventana flotante las marcas de banda, los colores de suelo, la cue
 - **Marcas de banda:** las 8 marcas sobre tu objetivo y un botón para quitarlas todas (clic derecho: solo la de tu objetivo).
 - **Colores de banda (marcadores de suelo):** azul, verde, morado, rojo y amarillo, y un botón para quitarlos todos. Si un color ya está puesto, se mueve al nuevo sitio.
 - **Ready** (comprobación de preparados) y **Pull**: al pulsarlo empieza la cuenta atrás; pulsándolo otra vez se cancela. Mientras corre, el botón muestra los segundos.
-- **Botones de líder:** maestro despojador para ti (o botín libre si ya estaba), pasar el maestro despojador a otro jugador, dar o quitar asistente a todos (uno cada medio segundo).
+- **Botones de líder:** maestro despojador para ti (clic izquierdo; si ya estaba puesto, pasa a necesidad antes que codicia) o necesidad antes que codicia directamente (clic derecho), pasar el maestro despojador a otro jugador, dar o quitar asistente a todos (uno cada medio segundo).
 - Acceso a la ventana de banda del juego y a la pestaña de Alertas.
 - Candado para bloquear o mover la ventana.
 - **Distribución configurable:** horizontal o vertical, líneas por sección, tamaño, separación, margen, escala, opacidad, borde, tipo de botones (texto, icono o ambos), ancho, tipo y tamaño de letra, y qué secciones mostrar.

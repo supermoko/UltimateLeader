@@ -849,7 +849,7 @@ local function BuildLauncher()
     Text(launcher, "UltimateLeader v" .. ns.VERSION, 16, -16, "GameFontNormalLarge")
     Text(launcher, L["LAUNCHER_TEXT"], 16, -44, "GameFontHighlightSmall")
     Text(launcher, L["AUTHOR"], 16, -62, "GameFontDisableSmall")
-    Text(launcher, L["CREDITS"], 16, -124, "GameFontDisableSmall", nil, nil, nil, 560)   -- v1.0.3.2
+    Text(launcher, L["CREDITS"], 16, -124, "GameFontDisableSmall", nil, nil, nil, 560)   -- v1.0.3.3
     local b = NewButton(launcher, L["LAUNCHER_BTN"], 16, -86, 180, 24, function()
         if InterfaceOptionsFrame then InterfaceOptionsFrame:Hide() end
         if GameMenuFrame then GameMenuFrame:Hide() end
