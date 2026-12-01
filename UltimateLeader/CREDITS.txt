@@ -1,0 +1,26 @@
+UltimateLeader - Créditos
+=========================
+
+Autor
+  warrinton  (Discord: @warrinton)
+
+Compatibilidad
+  Deadly Boss Mods (DBM) y BigWigs: UltimateLeader puede enviar la barra de pull y de
+  descanso usando los mensajes de addon que esos addons entienden. No incluye código de
+  DBM ni de BigWigs, no depende de ellos y no está afiliado con sus autores.
+
+  RuEn Translator (mismo autor): opcional. Si está instalado y la opción está activada,
+  se le consultan las palabras que el diccionario propio no conoce.
+
+Traducción
+  El diccionario español -> inglés / ruso de Translate.lua es propio del addon.
+
+Interfaz
+  Mismo estilo que RuEn Translator y UltimatePointer, del mismo autor.
+  Los iconos de marcas de banda son los del propio juego (se usan por su ruta; no se
+  incluyen en el addon).
+
+World of Warcraft
+  World of Warcraft y Blizzard Entertainment son marcas registradas de Blizzard
+  Entertainment, Inc. Este addon no está creado, respaldado ni patrocinado por Blizzard.
+  Usa solo la API pública de addons del juego.

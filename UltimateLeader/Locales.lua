@@ -4,6 +4,7 @@ local ADDON_NAME, ns = ...
 local es = {
     LOADED          = "v%s cargado. Escribe |cff66ccff/ul|r para abrir la configuración.",
     AUTHOR          = "Autor: warrinton   ·   Discord: @warrinton",
+    CREDITS         = "Compatible con las barras de pull y descanso de DBM y BigWigs (no afiliado con esos addons).\nWorld of Warcraft es una marca de Blizzard Entertainment. Este addon no está respaldado por Blizzard.",
     YES = "sí", NO = "no",
 
     -- Mensajes de chat
@@ -234,6 +235,7 @@ local es = {
 local en = {
     LOADED          = "v%s loaded. Type |cff66ccff/ul|r to open the options.",
     AUTHOR          = "Author: warrinton   ·   Discord: @warrinton",
+    CREDITS         = "Works with DBM and BigWigs pull and break bars (not affiliated with those addons).\nWorld of Warcraft is a trademark of Blizzard Entertainment. This addon is not endorsed by Blizzard.",
     YES = "yes", NO = "no",
     NEED_LEAD       = "You must be the raid leader.",
     NEED_LEAD_ASSIST= "You must be leader or assistant.",

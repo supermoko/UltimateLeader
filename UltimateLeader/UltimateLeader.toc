@@ -4,7 +4,9 @@
 ## Notes-esES: Herramientas de líder: marcas, colores de banda, cuenta atrás de pull, botín maestro y asistentes.
 ## Notes-esMX: Herramientas de líder: marcas, colores de banda, cuenta atrás de pull, botín maestro y asistentes.
 ## Author: warrinton (Discord: @warrinton)
-## Version: 1.0.3.1
+## Version: 1.0.3.2
+## X-Credits: Works with DBM / BigWigs pull and break bars (not affiliated). Not an official Blizzard product.
+## X-Website: Discord @warrinton
 ## SavedVariables: UltimateLeaderDB
 
 Locales.lua

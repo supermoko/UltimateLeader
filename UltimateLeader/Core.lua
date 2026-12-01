@@ -2,13 +2,19 @@
     UltimateLeader - herramientas de líder de banda para WoW 5.4.8 (Mists of Pandaria)
     Autor: warrinton  ·  Discord: @warrinton
 
+    Créditos (ver CREDITS.txt):
+      - Compatible con las barras de pull y descanso de Deadly Boss Mods (DBM) y BigWigs:
+        solo envía sus mensajes de addon; no incluye código de esos addons ni depende de ellos.
+      - Estilo de interfaz compartido con RuEn Translator y UltimatePointer (mismo autor).
+      - World of Warcraft es una marca de Blizzard Entertainment. Addon no oficial.
+
     Core.lua: base de datos, utilidades de grupo, cuenta atrás de pull,
     marcas de banda, acciones de líder, eventos y comandos.
 ]]
 local ADDON_NAME, ns = ...
 local L = ns.L
 
-ns.VERSION = "1.0.3.1"
+ns.VERSION = "1.0.3.2"
 ns.MEDIA = "Interface\\AddOns\\" .. ADDON_NAME .. "\\media\\"
 ns.commands = {}
 
