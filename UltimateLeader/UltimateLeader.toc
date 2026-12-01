@@ -1,0 +1,15 @@
+## Interface: 50400
+## Title: UltimateLeader
+## Notes: Raid leader tools: raid marks, world markers, pull countdown, master loot and assistants.
+## Notes-esES: Herramientas de líder: marcas, colores de banda, cuenta atrás de pull, botín maestro y asistentes.
+## Notes-esMX: Herramientas de líder: marcas, colores de banda, cuenta atrás de pull, botín maestro y asistentes.
+## Author: warrinton (Discord: @warrinton)
+## Version: 1.0.3.1
+## SavedVariables: UltimateLeaderDB
+
+Locales.lua
+Core.lua
+Translate.lua
+Style.lua
+Bar.lua
+Options.lua
