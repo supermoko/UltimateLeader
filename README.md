@@ -11,11 +11,11 @@ Reúne en una ventana flotante las marcas de banda, los colores de suelo, la cue
 *Ventana flotante (arriba a la derecha) y configuración en la pestaña Alertas, con un texto traducido al inglés y mensajes guardados.*
 
 ## Descargas
-- **UltimateLeader 1.0.3.3:** [descargar zip](https://github.com/supermoko/UltimateLeader/archive/refs/heads/main.zip) · [cómo instalarlo](#instalación)
+- **UltimateLeader 1.0.3.3:** [UltimateLeader-1.0.3.3.zip](descargas/UltimateLeader-1.0.3.3.zip?raw=1) · [cómo instalarlo](#instalación)
 
 ## Instalación
-1. Descarga el addon: **[UltimateLeader (zip)](https://github.com/supermoko/UltimateLeader/archive/refs/heads/main.zip)**.
-2. Descomprime el zip. Dentro de la carpeta `UltimateLeader-main` está la carpeta `UltimateLeader`: cópiala en `World of Warcraft/Interface/AddOns/`.
+1. Descarga el addon: **[UltimateLeader-1.0.3.3.zip](descargas/UltimateLeader-1.0.3.3.zip?raw=1)**.
+2. Descomprime el zip y copia la carpeta `UltimateLeader` en `World of Warcraft/Interface/AddOns/`.
 3. Entra al juego y escribe `/ul` para abrir la configuración.
 
 ## Funciones
